@@ -26,3 +26,7 @@
 | [BatteryLens](https://github.com/booeq/BatteryLens) | Android | `android` | 零常驻 WakeLock 的电池监测与待机耗电诊断 |
 | [Reash](https://github.com/booeq/Reash) | Windows | `windows` | 无边框悬浮 TXT 文本阅读条 |
 | [AiRecordsView](https://github.com/booeq/AiRecordsView) | Web / Python | `web` `ai` | 本地 AI 聊天档案（TRAE / ZCode）阅读与全文检索 |
+
+---
+
+> 个人开发规范与新项目清单见：[standards/dev-standards.md](standards/dev-standards.md)
