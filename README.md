@@ -10,6 +10,7 @@
 | [DeepRead](https://github.com/booeq/DeepRead) | Android | `deep` `android` | 本地电子书阅读器（微信读书风格 × 开放书源） |
 | [DeepSend](https://github.com/booeq/DeepSend) | Windows / Android | `deep` `windows` `android` | 局域网 / 蓝牙跨端文件、图片与文本传输工具 |
 | [DeepFeed](https://github.com/booeq/DeepFeed) | Web | `deep` `web` | 多平台内容聚合信息流浏览器 |
+| [DeepGit](https://github.com/booeq/DeepGit) | Windows | `deep` `windows` | 多平台 Git 统一项目管理工具（GitHub / Gitee 看板与本地工作区联动） |
 
 ## Kit 系列（Windows 系统与硬件工具）
 
